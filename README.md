@@ -100,19 +100,15 @@ ProfilePilot follows a proposed client-server architecture.
              |
              v
        LOCAL STORAGE
-       (Prototype Data)
              |
              v
-        FLASK REST API
-          (Python)
+        REST API
              |
              v
      SKILL-MATCHING ENGINE
-       (Rule-Based Logic)
              |
              v
        COMPANY DATASET
-   (Roles and Requirements)
              |
              v
       MATCHING RESULTS
