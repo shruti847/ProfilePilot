@@ -1,5 +1,4 @@
 # ProfilePilot 
-# ProfilePilot
 ### AI-Powered Student Portfolio Development and Internship Recommendation Platform
 
 **Developed by:** Shruti Mishra  
