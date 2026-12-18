@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfilePilot | Build Portfolio That Gets You Hired</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Profile<span>Pilot</span></div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#builder">Builder</a>
+            <a href="#matcher">Skill Matcher</a>
+            <a href="portfolio.html">My Portfolio</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div>
+            <span class="badge">AI-POWERED • FOR STUDENTS & INTERNS</span>
+
+            <h1>
+                Build a Portfolio<br>
+                That Gets You <span>Hired.</span>
+            </h1>
+
+            <p class="sub">
+                Create a professional portfolio in 2 minutes. Customize it for every company.
+                Check your skill match before you apply — and fix gaps with recommended courses.
+            </p>
+
+            <div class="hero-btns">
+                <a href="#builder" class="btn-primary">Build My Portfolio →</a>
+                <a href="portfolio.html" class="btn-outline">View My Portfolio</a>
+            </div>
+
+            <p class="trust">
+                For Interns • Cybersecurity • Cloud • AI/ML • Web Dev • All Branches
+            </p>
+        </div>
+
+        <!-- CORRECTED HERO CARD - Score Inside White Box, No ? Avatar -->
+        <div class="hero-card">
+            <div class="mini">
+                <div class="avatar">👩‍💻</div>
+
+                <div>
+                    <b id="heroName">Hello, Intern 👋</b><br>
+                    <span id="heroHeadline" style="font-size:13px;color:#64748B">
+                        Your portfolio is ready to build
+                    </span>
+                </div>
+
+                <span class="live">● LIVE</span>
+            </div>
+
+            <div style="background:#F0FDF9;border:1px solid #CCFBF1;border-radius:12px;padding:14px;margin-top:14px;text-align:center">
+                <p style="font-size:12px;letter-spacing:1px;font-weight:700;color:#64748B">
+                    YOUR COMPATIBILITY SCORE
+                </p>
+
+                <div id="heroScore" style="font-size:42px;font-weight:800;color:#0F2A44;line-height:1.1">
+                    --%
+                </div>
+
+                <p id="heroScoreLabel" style="font-size:13px;font-weight:700;color:#0E9F8A">
+                    Run Matcher to Check
+                </p>
+
+                <div class="bar">
+                    <div id="heroBar" style="width:0%"></div>
+                </div>
+
+                <p class="small" id="heroMatchText" style="margin-top:8px">
+                    Fill your skills and paste a Job Description below to see your match.
+                </p>
+            </div>
+
+            <a
+                href="portfolio.html"
+                class="btn-primary"
+                style="display:block;text-align:center;margin-top:14px"
+            >
+                View My Public Portfolio →
+            </a>
+
+            <button
+                onclick="logout()"
+                style="width:100%;margin-top:8px;background:#fff;border:1px solid #FECACA;color:#EF4444;padding:10px;border-radius:8px;cursor:pointer;font-weight:600"
+            >
+                Logout
+            </button>
+        </div>
+    </header>
+
+    <main class="grid">
+        <section class="card" id="builder">
+            <h2>1. Your Professional Profile</h2>
+
+            <label>Full Name *</label>
+            <input id="name" placeholder="">
+
+            <label>Professional Headline</label>
+            <input id="headline" placeholder="">
+
+            <label>Email • Phone • LinkedIn • GitHub</label>
+            <input
+                id="contact"
+                placeholder="">
+
+            <label>Education</label>
+            <textarea
+                id="education"
+                placeholder=""
+            ></textarea>
+
+            <label>Skills (comma separated)</label>
+            <textarea
+                id="skills"
+                placeholder=""
+            ></textarea>
+
+            <label>Projects (one per line)</label>
+            <textarea
+                id="projects"
+                placeholder=""
+            ></textarea>
+
+            <label>Certifications</label>
+            <textarea
+                id="certs"
+                placeholder=""
+            ></textarea>
+
+            <label>Career Interests</label>
+            <input id="interests" placeholder="">
+
+            <h3 style="margin-top:18px">Customize For This Company</h3>
+
+            <p class="small">
+                Untick to hide a section from this application.
+            </p>
+
+            <label class="check">
+                <input type="checkbox" id="showEdu" checked>
+                Education
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="showSkills" checked>
+                Skills
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="showProjects" checked>
+                Projects
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="showCerts" checked>
+                Certifications
+            </label>
+
+            <button class="btn-primary" onclick="generateObjective()">
+                ✦ Generate AI Objective For This Role
+            </button>
+
+            <textarea
+                id="objective"
+                placeholder=""
+            ></textarea>
+
+            <button class="btn-dark" onclick="updatePreview()">
+                Update Portfolio Preview →
+            </button>
+        </section>
+
+        <section>
+            <div class="card" id="matcher">
+                <h2>2. Internship Skill Matcher</h2>
+
+                <label>Paste Job Description</label>
+                <textarea
+                    id="jobDesc"
+                    placeholder="Paste the internship JD here... e.g. We are hiring Python Intern. Requirements: Python, Linux, Git, SQL..."
+                ></textarea>
+
+                <label>Target Role</label>
+                <input id="jobRole" placeholder="e.g. Cybersecurity Intern">
+
+                <button class="btn-green" onclick="runMatch()">
+                    Calculate Compatibility Score
+                </button>
+
+                <div id="matchResult"></div>
+            </div>
+
+            <div class="card">
+                <h2>3. Live Portfolio Preview</h2>
+
+                <div id="preview"></div>
+
+                <div style="display:flex;gap:10px">
+                    <button class="btn-dark" onclick="window.print()">
+                        Download as PDF
+                    </button>
+
+                    <button class="btn-outline-dark" onclick="copyLink()">
+                        Copy Public Link
+                    </button>
+                </div>
+
+                <p class="small" style="margin-top:10px">
+                    This preview is what recruiters will see.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ProfilePilot • Built for Students & Interns</p>
+
+        <p class="small">
+            Navy for Trust, Teal for Growth • Made for Internship Applications
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
