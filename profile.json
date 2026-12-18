@@ -1,0 +1,27 @@
+{
+  "name": "Shruti Mishra",
+  "headline": "Cybersecurity Enthusiast | AI/ML Learner | Cloud Computing",
+  "contact": "shrutimishra.rs@gmail.com ",
+  "education": "B.Tech, Computer Science & Engineering — AKTU UNIVERSITY (2025–2029) | CGPA: 7.03\nCoursework: Cybersecurity, Cloud Computing, AI/ML",
+  "skills": [
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Linux",
+    "Git",
+    "Cybersecurity",
+    "Cloud Computing"
+  ],
+  "projects": "HostelEase — Hostel Management Web App | HTML, JS, Firebase | Solved room allocation for 200+ students\nNetwork Scanner in Python — Port Scanning & Vulnerability Detection | Python, Nmap\nProfilePilot — AI Portfolio Builder & Skill Matcher | Node.js, Express, JavaScript",
+  "certs": "Google Cybersecurity Professional Certificate | IBM Cloud Computing | AWS Cloud Practitioner (Pursuing)",
+  "interests": "Cybersecurity, Cloud Computing, AI/ML, Web Development",
+  "objective": "",
+  "show": {
+    "edu": true,
+    "skills": true,
+    "projects": true,
+    "certs": true
+  },
+  "updatedAt": "2026-12-18T09:11:54.398Z"
+}
