@@ -297,8 +297,5 @@ Computer Science and Engineering Student
 
 ---
 
-## 15. License
-
-This project is currently developed as an academic and internship-related assignment.
-
 A suitable open-source license can be added when the project is prepared for public distribution.
+\\\\\\\\\\\\\\\\
