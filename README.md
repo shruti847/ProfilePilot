@@ -296,6 +296,3 @@ Computer Science and Engineering Student
 - Cloud Computing
 
 ---
-
-A suitable open-source license can be added when the project is prepared for public distribution.
-\\\\\\\\\\\\\\\\
